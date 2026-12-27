@@ -85,3 +85,5 @@ The launcher is at `dist\mMove\mMove.exe`. To share the build, zip the entire `d
 
 - giannisdal
 - sudoencrypted
+
+Profiles: https://github.com/giannisdal, https://github.com/sudoencrypted
