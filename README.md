@@ -80,3 +80,8 @@ The launcher is at `dist\mMove\mMove.exe`. To share the build, zip the entire `d
 - `assets/` contains the logo and Windows icon.
 - `scripts/build-macos.sh` builds the native macOS bundle.
 - `manifest.txt` declares the JAR entry point.
+
+## Authors
+
+- giannisdal
+- sudoencrypted
